@@ -1,0 +1,8 @@
+C:\Users\sarko\source\repos\LinkTask\LinkTask\bin\Debug\LinkTask.exe.config
+C:\Users\sarko\source\repos\LinkTask\LinkTask\bin\Debug\LinkTask.exe
+C:\Users\sarko\source\repos\LinkTask\LinkTask\bin\Debug\LinkTask.pdb
+C:\Users\sarko\source\repos\LinkTask\LinkTask\obj\Debug\Task.csproj.AssemblyReference.cache
+C:\Users\sarko\source\repos\LinkTask\LinkTask\obj\Debug\Task.csproj.CoreCompileInputs.cache
+C:\Users\sarko\source\repos\LinkTask\LinkTask\obj\Debug\LinkTask.exe
+C:\Users\sarko\source\repos\LinkTask\LinkTask\obj\Debug\LinkTask.pdb
+C:\Users\sarko\source\repos\LinkTask\LinkTask\obj\Debug\LinkTask.exe.config
