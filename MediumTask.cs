@@ -20,10 +20,10 @@ namespace LinqProject
             Console.WriteLine("--");
             // 6 задача Найди максимальное, минимальное и среднее значение с помощью LINQ.
             int[] Numbers = { 3, 7, 2, 9, 4 };
-            var result12 = (Max: Numbers.Max(n => n), Min: Numbers.Min(n => n), Average: Numbers.Average(n => n));
-            Console.WriteLine(result12.Min);
-            Console.WriteLine(result12.Average);
-            Console.WriteLine(result12.Max);
+            var resultNumbers = (Max: Numbers.Max(n => n), Min: Numbers.Min(n => n), Average: Numbers.Average(n => n));
+            Console.WriteLine(resultNumbers.Min);
+            Console.WriteLine(resultNumbers.Average);
+            Console.WriteLine(resultNumbers.Max);
             Console.WriteLine("--");
             // 7 задача Объедини их так, чтобы получить список студентов с их оценками.
             var students = new List<Student>
@@ -51,9 +51,9 @@ namespace LinqProject
             }
             Console.WriteLine("--");
             // 8 задача Получи коллекцию только уникальных чисел.
-            int[] numbers3 = { 1, 2, 2, 3, 4, 4, 5 };
-            IEnumerable<int> result123 = numbers3.Distinct();
-            foreach (var NUM in result123)
+            int[] numbers = { 1, 2, 2, 3, 4, 4, 5 };
+            IEnumerable<int> resultOfNumbers = numbers3.Distinct();
+            foreach (var NUM in resultOfNumbers)
             {
                 Console.WriteLine(NUM);
             }
