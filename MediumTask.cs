@@ -10,8 +10,8 @@ namespace LinqProject
         {
             // 5 задача Сгруппируй города по первой букве.
             List<string> cities = new List<string> { "Moscow", "Madrid", "Berlin", "Boston", "Munich" };
-            var Result = cities.GroupBy(city => city[0]).ToList();
-            foreach (var group in Result)
+            var resultCitis = cities.GroupBy(city => city[0]).ToList();
+            foreach (var group in resultCitis)
             {
                 Console.WriteLine(group.Key);
                 foreach (var city in group)
