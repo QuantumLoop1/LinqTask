@@ -60,13 +60,13 @@ namespace LinqProject
                 new { Name = "Phone", Price = 500 },
                 new { Name = "Tablet", Price = 700 }
             };
-            var rEsult = products.Select(g => new
+            var resultProduct = products.Select(g => new
             {
                 name = g.Name,
                 price = g.Price,
                 DiscountedPrice = g.Price * 0.9
             });
-            foreach (var product in rEsult)
+            foreach (var product in resultProduct)
             {
                 Console.WriteLine($"{product.name}, {product.price}, {product.DiscountedPrice}");
             }
