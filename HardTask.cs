@@ -64,11 +64,11 @@ namespace LinqProject
             {
                 name = g.Name,
                 price = g.Price,
-                DiscountedPrice = g.Price * 0.9
+                discountedPrice = g.Price * 0.9
             });
             foreach (var product in resultProduct)
             {
-                Console.WriteLine($"{product.name}, {product.price}, {product.DiscountedPrice}");
+                Console.WriteLine($"{product.name}, {product.price}, {product.discountedPrice}");
             }
         }
     }
