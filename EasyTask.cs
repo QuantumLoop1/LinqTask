@@ -36,10 +36,10 @@ namespace LinkTask
             Console.WriteLine("--");
             // 4 задача Получи новый массив, где каждый элемент возведён в квадрат.
             int[] nums = { 1, 2, 3, 4 };
-            IEnumerable<int> Nums = nums.Select(n => n * n).ToList();
-            foreach (var Num in Nums)
+            IEnumerable<int> numbers = nums.Select(n => n * n).ToList();
+            foreach (var num in numbers)
             {
-                Console.WriteLine(Num);
+                Console.WriteLine(num);
             }
             Console.WriteLine("--");
         }
