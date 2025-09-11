@@ -53,9 +53,9 @@ namespace LinqProject
             // 8 задача Получи коллекцию только уникальных чисел.
             int[] numbers = { 1, 2, 2, 3, 4, 4, 5 };
             IEnumerable<int> resultOfNumbers = numbers.Distinct();
-            foreach (var NUM in resultOfNumbers)
+            foreach (var uniqueNum in resultOfNumbers)
             {
-                Console.WriteLine(NUM);
+                Console.WriteLine(uniqueNum);
             }
             Console.WriteLine("--");
         }
